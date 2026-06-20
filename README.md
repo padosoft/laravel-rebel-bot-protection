@@ -1,5 +1,8 @@
 # Laravel Rebel — Bot Protection
 
+> Official documentation: https://doc.laravel-rebel.padosoft.com
+
+
 > **One line of code stands between your login form and the bots.** This package is a pluggable
 > anti-bot / CAPTCHA gate: it takes the little token your CAPTCHA widget produces in the browser,
 > checks it server-side with the provider (Cloudflare Turnstile, Google reCAPTCHA v3 or hCaptcha),
@@ -363,3 +366,4 @@ first time around.
 ## License
 
 **License:** MIT — see [LICENSE](LICENSE). Part of the [`padosoft/laravel-rebel`](https://github.com/padosoft) suite.
+
